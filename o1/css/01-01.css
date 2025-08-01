@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;700&display=swap');
+/* Global variables */
+:root {
+    /* typography */
+    --primary-font: 'Fira Sans', sans-serif;
+    --headline-font: 'Source serif Pro', serif;
+    --Primary-text-weight: 300;
+    --base-font-size: 16px;
+
+    /* colors*/
+    --primary-color: #005f73;
+    --secondary-color: #6c757d;
+    --tertiary-color: #0a9396;
+    --neutral-color: #6c757d;
+    --accent-color-bright: #ee9b00;
+    --accent-color-dark: #ae2012;
+    --border-color: #dec2e6;
+    --background-color: #f8f9fa;
+
+    --header-bg-color: var(--tertiary-color);
+    --header-text-color: var(--primary-color);
+
+    /* sizing*/
+    --border-radius: 6px;
+  
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--secondary-color);
+    font-family: var(--primary-font);   
+    padding: var(--body-padding);
+}
+
+h1 {
+    color: var(--primary-color);
+    margin-top: 5px;
+    font-family: var(--headline-font);
+}
+
+h2 {
+    color: var(--secondary-color);
+    margin-top: 5px, 10;
+    font-family: var(--headline-font);
+}
+
+.container {
+    border: solid 1px var(--border-color);
+    border-radius: var(--border-radius);
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+}
+
+.container h2 {
+    background-color: var(--header-bg-color);
+    color: var(--header-text-color);
+    padding: 5px 10px;
+    border-radius: var(--border-radius);
+}
+
+.btn {
+    background-color: var(--primary-color);
+    border-radius: var(--border-radius);
+    color: var(--background-color);
+    cursor: pointer;
+    padding: 6px 12px;
+    transition: background-color .3s ease;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: var(--accent-color);
+}
+
