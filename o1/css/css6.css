@@ -1,0 +1,77 @@
+:root {
+  --text-color: #2d2d2d;
+  --bg-color: #3cd6d2;
+  --menu-text-color: #9df2f9;
+  --menuu-text-hover-color: #efbe22;
+  --menu-bg-color: #032a3c;
+  --accent-color: #f0c127;
+  --dark-color: #000;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 120%;
+  line-height: 1.5;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-weight: 400;
+  overflow-x: hidden;
+}
+
+h1 {
+  margin: 2rem auto 0;
+  font-weight: 300;
+}
+
+h2 {
+  font-weight: 300;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+header {
+  margin-bottom: 2rem;
+}
+
+main {
+  margin: 0 auto;
+  max-width: 1000px;
+  width: calc(100vw - 4em);
+}
+
+header h1 {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  max-width: 4rem;
+  padding-right: 1rem;
+  border-radius: 2rem;
+}
+
+.fullWidth {
+  max-width: 100vw;
+  width: 100vw;
+  max-height: 100vh;
+  margin: 0 calc(-50vw + 50%);
+  object-fit: cover;
+}
+
+h2.focus {
+  background-color: var(--accent-color);
+  color: var(--dark-color);
+  text-align: center;
+  width: 100vw;
+  margin: 2rem calc(-50vw + 50%);
+  padding: 2rem;
+}
